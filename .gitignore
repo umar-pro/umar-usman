@@ -1,0 +1,12 @@
+# Compiled binaries
+*.exe
+campus_analytics
+build/
+*.o
+*.obj
+
+# Text output / reports
+report_output.txt
+
+# VS Code directory (optional, but good to ignore user settings)
+.vscode/
